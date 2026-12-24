@@ -2,16 +2,16 @@
   Edit everything a visitor reads here. Placeholders are wrapped in [brackets].
 */
 
-import pawprintFlyers from "../../assets/projects/Pawprint/1st.jpg";
-import pawprintMap from "../../assets/projects/Pawprint/2nd.jpg";
-import pawprintFlyerForm from "../../assets/projects/Pawprint/3rd.jpg";
-import portraitImage from "../../assets/profile.jpg";
-import kitaLanding from "../../assets/projects/Kita/1st.png";
-import kitaDashboard from "../../assets/projects/Kita/2nd.png";
-import kitaReports from "../../assets/projects/Kita/3rd.png";
-import wedsnapAbout from "../../assets/projects/WedSnap/1st.jpg";
-import wedsnapHome from "../../assets/projects/WedSnap/2nd.jpg";
-import wedsnapEvent from "../../assets/projects/WedSnap/3rd.jpg";
+const pawprintFlyers = "/projects/pawprint/1.jpg";
+const pawprintMap = "/projects/pawprint/2.jpg";
+const pawprintFlyerForm = "/projects/pawprint/3.jpg";
+const portraitImage = "/images/profile.jpg";
+const kitaLanding = "/projects/kita/1.png";
+const kitaDashboard = "/projects/kita/2.png";
+const kitaReports = "/projects/kita/3.png";
+const wedsnapAbout = "/projects/wedsnap/1.jpg";
+const wedsnapHome = "/projects/wedsnap/2.jpg";
+const wedsnapEvent = "/projects/wedsnap/3.jpg";
 
 export const NAME = "Kent E. Buno";
 export const ROLE = "IT Student · Aspiring Software Developer";
@@ -30,7 +30,7 @@ export const LINKEDIN_URL = "https://www.linkedin.com/in/kent-buno-632863330/";
 export const LINKEDIN_LABEL = "linkedin.com/in/kent-buno-632863330";
 
 export const PORTRAIT_IMAGE = portraitImage;
-export const SCHOOL_LOGO = "/ctu-logo.png";
+export const SCHOOL_LOGO = "/images/ctu-logo.png";
 export const SCHOOL_LOGO_ALT = "Cebu Technological University seal";
 
 export const HERO_BIO =
@@ -129,7 +129,7 @@ export type Project = {
   layout?: "wide" | "tall" | "row";
 };
 
-/* Project details read from the assets/projects folders (descriptions.txt). */
+/* Project details and screenshot paths (all images live under public/). */
 export const PROJECTS: Project[] = [
   {
     id: "kita",
@@ -215,17 +215,17 @@ export const PROJECTS: Project[] = [
     ],
     screenshots: [
       {
-        src: "/projects/restease-1.png",
+        src: "/projects/restease/1.png",
         alt: "Restease — St. William Funeral Home landing page",
         caption: "St. William Funeral Home landing page",
       },
       {
-        src: "/projects/restease-2.png",
+        src: "/projects/restease/2.png",
         alt: "Restease — Admin Overview dashboard",
         caption: "Admin Overview dashboard",
       },
       {
-        src: "/projects/restease-3.png",
+        src: "/projects/restease/3.png",
         alt: "Restease — Procurement Overview dashboard",
         caption: "Procurement Overview dashboard",
       },
@@ -349,17 +349,17 @@ export const PROJECTS: Project[] = [
     ],
     screenshots: [
       {
-        src: "/projects/ecoquest-1.png",
+        src: "/projects/ecoquest/1.png",
         alt: "Ecoquest — Title screen",
         caption: "Title screen",
       },
       {
-        src: "/projects/ecoquest-2.png",
+        src: "/projects/ecoquest/2.png",
         alt: "Ecoquest — Character selection",
         caption: "Character selection",
       },
       {
-        src: "/projects/ecoquest-3.png",
+        src: "/projects/ecoquest/3.png",
         alt: "Ecoquest — EcoQuest Island map",
         caption: "EcoQuest Island map",
       },
