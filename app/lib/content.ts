@@ -132,54 +132,6 @@ export type Project = {
 /* Project details and screenshot paths (all images live under public/). */
 export const PROJECTS: Project[] = [
   {
-    id: "kita",
-    title: "KITA",
-    category: "web",
-    role: "Full-Stack Developer",
-    date: "December 2026",
-    summary:
-      "A responsive school-garden ledger for the Gulayan sa Paaralan Program, bringing vegetable sales, income, expenses, planting progress, and school-year reports into one place.",
-    stack: [
-      "React 19",
-      "TypeScript",
-      "React Router",
-      "Tailwind CSS 4",
-      "TanStack Query",
-      "Axios",
-      "ASP.NET Core Web API · .NET 10",
-      "Entity Framework Core",
-      "PostgreSQL",
-      "JWT",
-    ],
-    features: [
-      "Track vegetable sales, other income, expenses, and planting progress",
-      "Review school-year balances and computed financial summaries",
-      "Generate print-ready school reports and spreadsheet exports",
-      "Use a responsive interface designed for mobile, tablet, and desktop",
-    ],
-    links: [
-      { label: "Frontend repository", url: "https://github.com/bunokent/kita-frontend" },
-      { label: "Backend API repository", url: "https://github.com/bunokent/kita-backend" },
-    ],
-    screenshots: [
-      {
-        src: kitaLanding,
-        alt: "KITA school garden ledger landing page",
-        caption: "KITA garden ledger",
-      },
-      {
-        src: kitaDashboard,
-        alt: "KITA dashboard with school-year balance and garden finance summary",
-        caption: "School-year dashboard",
-      },
-      {
-        src: kitaReports,
-        alt: "KITA print-ready school garden income and expense report",
-        caption: "Print-ready reports",
-      },
-    ],
-  },
-  {
     id: "restease",
     title: "Restease",
     category: "web",
@@ -231,6 +183,54 @@ export const PROJECTS: Project[] = [
       },
     ],
     layout: "wide",
+  },
+  {
+    id: "kita",
+    title: "KITA",
+    category: "web",
+    role: "Full-Stack Developer",
+    date: "December 2026",
+    summary:
+      "A responsive school-garden ledger for the Gulayan sa Paaralan Program, bringing vegetable sales, income, expenses, planting progress, and school-year reports into one place.",
+    stack: [
+      "React 19",
+      "TypeScript",
+      "React Router",
+      "Tailwind CSS 4",
+      "TanStack Query",
+      "Axios",
+      "ASP.NET Core Web API · .NET 10",
+      "Entity Framework Core",
+      "PostgreSQL",
+      "JWT",
+    ],
+    features: [
+      "Track vegetable sales, other income, expenses, and planting progress",
+      "Review school-year balances and computed financial summaries",
+      "Generate print-ready school reports and spreadsheet exports",
+      "Use a responsive interface designed for mobile, tablet, and desktop",
+    ],
+    links: [
+      { label: "Frontend repository", url: "https://github.com/bunokent/kita-frontend" },
+      { label: "Backend API repository", url: "https://github.com/bunokent/kita-backend" },
+    ],
+    screenshots: [
+      {
+        src: kitaLanding,
+        alt: "KITA school garden ledger landing page",
+        caption: "KITA garden ledger",
+      },
+      {
+        src: kitaDashboard,
+        alt: "KITA dashboard with school-year balance and garden finance summary",
+        caption: "School-year dashboard",
+      },
+      {
+        src: kitaReports,
+        alt: "KITA print-ready school garden income and expense report",
+        caption: "Print-ready reports",
+      },
+    ],
   },
   {
     id: "pawprint",
