@@ -211,6 +211,7 @@ export const PROJECTS: Project[] = [
       "Use a responsive interface designed for mobile, tablet, and desktop",
     ],
     links: [
+      { label: "Live demo", url: "https://kita.bunokent.site" },
       { label: "Frontend repository", url: "https://github.com/bunokent/kita-frontend" },
       { label: "Backend API repository", url: "https://github.com/bunokent/kita-backend" },
     ],
