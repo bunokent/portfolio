@@ -848,15 +848,24 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   max-width: 840px;
-  gap: clamp(20px, 2.5vw, 30px);
+  gap: 0;
   margin-inline: auto;
 }
 
 .work-project {
   min-width: 0;
-  overflow: hidden;
-  border: 1px solid var(--line-strong);
-  background: var(--surface);
+  border-top: 1px solid var(--line);
+  padding-block: clamp(28px, 3.5vw, 48px);
+}
+
+.work-showcase > .work-project:first-child {
+  border-top: 0;
+  padding-top: clamp(20px, 2.5vw, 32px);
+}
+
+.work-slider,
+.work-project__no-preview {
+  border: 1px solid var(--line);
 }
 
 .work-slider__frame,
@@ -1025,8 +1034,7 @@
 .work-project__content {
   display: grid;
   gap: clamp(12px, 1.5vw, 16px);
-  padding: clamp(16px, 2vw, 20px);
-  border-top: 1px solid var(--line);
+  padding-top: clamp(16px, 2vw, 20px);
 }
 
 .work-project__meta {
@@ -1263,7 +1271,7 @@
   }
 
   .work-project__content {
-    padding: 16px;
+    padding-top: 14px;
   }
 
   .work-project__meta {
@@ -1282,5 +1290,91 @@
   .work-slider__button,
   .work-slider__play {
     transition: none;
+  }
+}
+
+/* ================================================================ projects — desktop
+   Each project is a full-width row: the preview image in the left column,
+   the project data in the right column. Rows are separated by hairlines —
+   no card chrome. Below 901px the stacked column above still applies. */
+
+@media (min-width: 901px) {
+  .work-project-filters {
+    max-width: none;
+    margin-inline: 0;
+  }
+
+  .work-showcase {
+    max-width: none;
+  }
+
+  .work-project {
+    display: grid;
+    grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr);
+    gap: clamp(24px, 3.2vw, 56px);
+    align-items: start;
+    padding-block: clamp(36px, 4.5vw, 64px);
+  }
+
+  .work-showcase > .work-project:first-child {
+    padding-top: clamp(28px, 3.5vw, 48px);
+  }
+
+  /* Let the screenshot frame grow with the wider column. */
+  .work-showcase > .work-project:not(.work-project--portrait) .work-slider__frame,
+  .work-showcase > .work-project:not(.work-project--portrait) .work-project__no-preview {
+    min-height: 300px;
+    max-height: 420px;
+  }
+
+  .work-showcase .work-project__title {
+    font-size: clamp(1.9rem, 2.7vw, 2.7rem);
+  }
+
+  .work-slider__controls {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+
+  .work-slider__actions {
+    margin-left: auto;
+  }
+
+  .work-project__content {
+    align-content: start;
+    gap: clamp(14px, 1.7vw, 22px);
+    padding-top: 0;
+  }
+}
+
+@media (min-width: 901px) {
+  .work-showcase .work-slider__slide img {
+    transition: transform 640ms var(--ease);
+  }
+
+  .work-showcase .work-project__meta > span:first-child,
+  .work-showcase .work-project__title {
+    transition: color 220ms var(--ease);
+  }
+}
+
+@media (min-width: 901px) and (hover: hover) {
+  .work-showcase > .work-project:hover .work-slider__slide img {
+    transform: scale(1.02);
+  }
+
+  .work-showcase > .work-project:hover .work-project__meta > span:first-child,
+  .work-showcase > .work-project:hover .work-project__title {
+    color: var(--accent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .work-showcase .work-slider__slide img {
+    transition: none;
+  }
+
+  .work-showcase > .work-project:hover .work-slider__slide img {
+    transform: none;
   }
 }
