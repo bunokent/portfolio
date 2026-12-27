@@ -422,8 +422,8 @@ export default function Home() {
                 Open a shell
               </h2>
               <p className="shell__lead">
-                The terminal is where I do most of my work. This one runs a few
-                commands about me — try it.
+                I do most of my work in the terminal. This one runs a few
+                commands about me. Try one.
               </p>
               <p className="shell__note">
                 Try projects --mobile, skills --frontend, contacts --linkedin, or education --coursework.
@@ -562,8 +562,8 @@ export default function Home() {
             </h2>
             <p className="close__lead">
               I&rsquo;m looking for an internship on a web or product team for the
-              second semester of 2027. If you&rsquo;re hiring — or just want to talk
-              about a project — email me.
+              second semester of 2027. Email me if you&rsquo;re hiring, or if you
+              just want to talk about a project.
             </p>
             <a className="close__addr" href={`mailto:${EMAIL}`}>
               {EMAIL}
