@@ -392,7 +392,7 @@ export default function Home() {
                 </h2>
               </div>
               <p className="section__lead">
-                The tools I reach for, grouped by how I use them.
+                The tools and technologies I work with, grouped by how I use them.
               </p>
             </div>
             <dl className="skill-table" data-reveal="stagger">

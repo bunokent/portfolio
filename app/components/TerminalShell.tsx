@@ -126,18 +126,18 @@ function buildCommands(onTheme: () => string): Record<string, Command> {
     run: (args) => {
       const filter = parseFilter("skills", args, {
         languages: "Languages",
-        frontend: "Frontend",
-        backend: "Backend",
+        frontend: "Frontend Libraries & Tooling",
+        backend: "Backend Frameworks & API Development",
         databases: "Databases",
         database: "Databases",
         mobile: "Mobile Development",
         "mobile-development": "Mobile Development",
-        tools: "Tools & Platforms",
-        platforms: "Tools & Platforms",
-        "tools-and-platforms": "Tools & Platforms",
-        cloud: "Cloud & Services",
-        services: "Cloud & Services",
-        "cloud-and-services": "Cloud & Services",
+        tools: "Developer Tools & Platforms",
+        platforms: "Developer Tools & Platforms",
+        "tools-and-platforms": "Developer Tools & Platforms",
+        cloud: "Cloud Services",
+        services: "Cloud Services",
+        "cloud-and-services": "Cloud Services",
       });
       if (filter.kind === "error") return filter.output;
 

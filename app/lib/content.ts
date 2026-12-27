@@ -49,10 +49,10 @@ export type SkillGroup = { group: string; items: string[] };
 export const SKILLS: SkillGroup[] = [
   {
     group: "Languages",
-    items: ["JavaScript", "TypeScript", "PHP", "Python", "C#", "Java", "SQL"],
+    items: ["JavaScript", "TypeScript", "PHP", "Python", "C#", "SQL"],
   },
   {
-    group: "Frontend",
+    group: "Frontend Libraries & Tooling",
     items: [
       "React",
       "Astro",
@@ -68,7 +68,7 @@ export const SKILLS: SkillGroup[] = [
     ],
   },
   {
-    group: "Backend",
+    group: "Backend Frameworks & API Development",
     items: [
       "Laravel",
       "Django",
@@ -82,7 +82,7 @@ export const SKILLS: SkillGroup[] = [
   { group: "Databases", items: ["PostgreSQL", "MySQL", "Redis"] },
   { group: "Mobile Development", items: ["React Native", "Expo", "Expo Router", "NativeWind"] },
   {
-    group: "Tools & Platforms",
+    group: "Developer Tools & Platforms",
     items: [
       "Git",
       "GitHub",
@@ -100,7 +100,7 @@ export const SKILLS: SkillGroup[] = [
   },
   {
     group: "Cloud Services",
-    items: ["Firebase", "Cloudinary", "Supabase", "Vercel"],
+    items: ["Firebase", "Cloudinary", "Supabase", "Vercel", "Cloudflare", "Render"],
   },
 ];
 
