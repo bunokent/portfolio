@@ -387,14 +387,45 @@ export const EDUCATION = {
   ],
 };
 
-export const CERTIFICATE = {
-  title: "The Complete Full-Stack Web Development Bootcamp",
-  issuer: "Udemy",
-  instructor: "Dr. Angela Yu, Developer and Lead Instructor",
-  completed: "October 6, 2026",
-  duration: "62 total hours",
-  number: "UC-7d28c582-f91c-4949-9bc6-4cafd73c7799",
-  verificationUrl:
-    "https://ude.my/UC-7d28c582-f91c-4949-9bc6-4cafd73c7799",
-  image: "/certificates/udemy-full-stack-web-development.jpg",
+export type Certificate = {
+  id: string;
+  title: string;
+  issuer: string;
+  instructor?: string;
+  completed: string;
+  duration?: string;
+  number: string;
+  verificationUrl: string;
+  image: string;
+  imageWidth: number;
+  imageHeight: number;
 };
+
+export const CERTIFICATES: Certificate[] = [
+  {
+    id: "udemy-full-stack",
+    title: "The Complete Full-Stack Web Development Bootcamp",
+    issuer: "Udemy",
+    instructor: "Dr. Angela Yu, Developer and Lead Instructor",
+    completed: "October 6, 2026",
+    duration: "62 total hours",
+    number: "UC-7d28c582-f91c-4949-9bc6-4cafd73c7799",
+    verificationUrl:
+      "https://ude.my/UC-7d28c582-f91c-4949-9bc6-4cafd73c7799",
+    image: "/certificates/udemy-full-stack-web-development.jpg",
+    imageWidth: 1033,
+    imageHeight: 768,
+  },
+  {
+    id: "cisco-intro-cybersecurity",
+    title: "Introduction to Cybersecurity",
+    issuer: "Cisco Networking Academy",
+    completed: "May 10, 2026",
+    number: "cc71f923-ccfe-4a1a-9997-e127a4f447e9",
+    verificationUrl:
+      "https://www.credly.com/badges/4394e63e-dba3-4a0f-aaf4-08c5d2e072c2",
+    image: "/certificates/introduction-to-cybersecurity-certificate.jpg",
+    imageWidth: 1650,
+    imageHeight: 1275,
+  },
+];

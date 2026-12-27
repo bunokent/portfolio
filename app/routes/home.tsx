@@ -10,7 +10,7 @@ import PixelMark from "~/components/PixelMark";
 import {
   ABOUT,
   AVAILABILITY,
-  CERTIFICATE,
+  CERTIFICATES,
   EDUCATION,
   EMAIL,
   GITHUB_LABEL,
@@ -489,65 +489,71 @@ export default function Home() {
               <div className="section__heading">
                 <SectionLabel index="06" slug="certificates" />
                 <h2 id="certificates-title" className="section__title">
-                  Certificate
+                  Certificates
                 </h2>
               </div>
               <p className="section__lead">
-                Full-stack web development coursework completed through Udemy.
+                Coursework and credentials completed through online learning platforms.
               </p>
             </div>
 
-            <article className="certificate__card" data-reveal="up">
-              <a
-                className="certificate__preview"
-                href={CERTIFICATE.image}
-                target="_blank"
-                rel="noreferrer"
-                aria-label="Open the full-size certificate image"
-              >
-                <img
-                  src={CERTIFICATE.image}
-                  alt={`Udemy certificate of completion: ${CERTIFICATE.title}`}
-                  width="1033"
-                  height="768"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </a>
-              <div className="certificate__details">
-                <div>
-                  <p className="certificate__issuer">
-                    {CERTIFICATE.issuer} · Certificate of completion
-                  </p>
-                  <h3 className="certificate__title">{CERTIFICATE.title}</h3>
-                  <p className="certificate__instructor">{CERTIFICATE.instructor}</p>
-                </div>
-
-                <dl className="certificate__facts">
-                  <div>
-                    <dt>Completed</dt>
-                    <dd>{CERTIFICATE.completed}</dd>
-                  </div>
-                  <div>
-                    <dt>Duration</dt>
-                    <dd>{CERTIFICATE.duration}</dd>
-                  </div>
-                  <div>
-                    <dt>Certificate ID</dt>
-                    <dd>{CERTIFICATE.number}</dd>
-                  </div>
-                </dl>
-
+            {CERTIFICATES.map((cert) => (
+              <article className="certificate__card" data-reveal="up" key={cert.id}>
                 <a
-                  className="btn btn--outline"
-                  href={CERTIFICATE.verificationUrl}
+                  className="certificate__preview"
+                  href={cert.image}
                   target="_blank"
                   rel="noreferrer"
+                  aria-label="Open the full-size certificate image"
                 >
-                  Verify certificate
+                  <img
+                    src={cert.image}
+                    alt={`${cert.issuer} certificate of completion: ${cert.title}`}
+                    width={cert.imageWidth}
+                    height={cert.imageHeight}
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </a>
-              </div>
-            </article>
+                <div className="certificate__details">
+                  <div>
+                    <p className="certificate__issuer">
+                      {cert.issuer} · Certificate of completion
+                    </p>
+                    <h3 className="certificate__title">{cert.title}</h3>
+                    {cert.instructor ? (
+                      <p className="certificate__instructor">{cert.instructor}</p>
+                    ) : null}
+                  </div>
+
+                  <dl className="certificate__facts">
+                    <div>
+                      <dt>Completed</dt>
+                      <dd>{cert.completed}</dd>
+                    </div>
+                    {cert.duration ? (
+                      <div>
+                        <dt>Duration</dt>
+                        <dd>{cert.duration}</dd>
+                      </div>
+                    ) : null}
+                    <div>
+                      <dt>Certificate ID</dt>
+                      <dd>{cert.number}</dd>
+                    </div>
+                  </dl>
+
+                  <a
+                    className="btn btn--outline"
+                    href={cert.verificationUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Verify certificate
+                  </a>
+                </div>
+              </article>
+            ))}
           </div>
         </section>
       </main>

@@ -235,6 +235,10 @@
   background: var(--bg);
 }
 
+.certificate__card + .certificate__card {
+  margin-top: clamp(24px, 4vw, 40px);
+}
+
 .certificate__preview {
   display: grid;
   min-width: 0;

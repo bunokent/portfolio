@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { FormEvent, KeyboardEvent, ReactNode } from "react";
 import {
   ABOUT,
-  CERTIFICATE,
+  CERTIFICATES,
   EDUCATION,
   EMAIL,
   GITHUB_LABEL,
@@ -86,7 +86,7 @@ function buildCommands(onTheme: () => string): Record<string, Command> {
               ["skills", "skills by group, e.g. --frontend"],
               ["projects", "filter by --web or --mobile"],
               ["education", "filter by --degree or --coursework"],
-              ["certificate", "course certificate and verification"],
+              ["certificate", "course certificates and verification"],
               ["contact", "filter with --email, --linkedin, --cv, etc."],
               ["theme", "switch between light and dark"],
               ["clear", "clear this screen"],
@@ -234,24 +234,24 @@ function buildCommands(onTheme: () => string): Record<string, Command> {
 
   const certificate: Command = {
     name: "certificate",
-    desc: "course certificate and verification",
-    run: () => [
-      {
-        kind: "out",
+    desc: "course certificates and verification",
+    run: () =>
+      CERTIFICATES.map((cert) => ({
+        kind: "out" as const,
         node: (
           <div className="term__certificate">
-            <p>{CERTIFICATE.title}</p>
+            <p>{cert.title}</p>
             <p>
-              {CERTIFICATE.issuer} · {CERTIFICATE.completed} · {CERTIFICATE.duration}
+              {cert.issuer} · {cert.completed}
+              {cert.duration ? ` · ${cert.duration}` : ""}
             </p>
-            <p>Instructor: {CERTIFICATE.instructor}</p>
-            <a href={CERTIFICATE.verificationUrl} target="_blank" rel="noreferrer">
+            {cert.instructor ? <p>Instructor: {cert.instructor}</p> : null}
+            <a href={cert.verificationUrl} target="_blank" rel="noreferrer">
               Verify certificate
             </a>
           </div>
         ),
-      },
-    ],
+      })),
   };
 
   const contact: Command = {

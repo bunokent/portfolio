@@ -6,7 +6,7 @@ const LINKS = [
   { id: "work", label: "Work" },
   { id: "skills", label: "Skills" },
   { id: "education", label: "Education" },
-  { id: "certificates", label: "Certificate" },
+  { id: "certificates", label: "Certificates" },
   { id: "contact", label: "Contact" },
 ];
 
