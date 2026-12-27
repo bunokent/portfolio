@@ -35,7 +35,7 @@ import {
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: `${NAME} — ${ROLE}` },
+    { title: `${NAME} | ${ROLE}` },
     {
       name: "description",
       content: `${HERO_BIO} Based in ${LOCATION}.`,
