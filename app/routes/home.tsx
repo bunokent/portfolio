@@ -268,7 +268,7 @@ export default function Home() {
                     Email me
                   </a>
                   <a className="btn btn--ghost" href={RESUME_URL} download>
-                    Download Resume
+                    Download Résumé
                   </a>
                 </div>
               </div>
@@ -582,7 +582,7 @@ export default function Home() {
                 {copyState === "copied" ? "Copied" : "Copy email"}
               </button>
               <a className="btn btn--ghost" href={RESUME_URL} download>
-                Download Resume
+                Download Résumé
               </a>
             </div>
             <p className="close__status" role="status" aria-live="polite">
