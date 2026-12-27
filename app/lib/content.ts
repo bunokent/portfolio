@@ -34,7 +34,7 @@ export const SCHOOL_LOGO = "/images/ctu-logo.png";
 export const SCHOOL_LOGO_ALT = "Cebu Technological University seal";
 
 export const HERO_BIO =
-  "Fourth-year IT student building web applications. Interested in full-stack development, systems thinking, and shipping small tools that solve real problems. Seeking an internship for the second semester of 2027.";
+  "Fourth-year IT student building web applications. Interested in full-stack development, systems thinking, and shipping small tools that solve real problems.";
 
 export const AVAILABILITY = "Seeking an internship for the second semester of 2027";
 
