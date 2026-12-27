@@ -22,7 +22,7 @@ export const PHONE_HREF = "tel:+639305330367";
 export const HOMETOWN = "San Agustin, Talibon, Bohol";
 export const LOCATION = "Day-as, Cebu City";
 export const UNIVERSITY = "Cebu Technological University Main Campus";
-export const RESUME_URL = "/resume.pdf";
+export const RESUME_URL = "/Kent_Buno_Resume.pdf";
 
 export const GITHUB_URL = "https://github.com/bunokent";
 export const GITHUB_LABEL = "github.com/bunokent";

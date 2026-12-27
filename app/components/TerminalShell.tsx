@@ -338,7 +338,7 @@ function buildCommands(onTheme: () => string): Record<string, Command> {
             <>
               <span>cv</span>
               <a href={RESUME_URL} download>
-                resume.pdf
+                Kent_Buno_Resume.pdf
               </a>
             </>
           ),
