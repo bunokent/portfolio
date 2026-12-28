@@ -36,12 +36,12 @@ export const SCHOOL_LOGO_ALT = "Cebu Technological University seal";
 export const HERO_BIO =
   "Fourth-year IT student building web applications. Interested in full-stack development, systems thinking, and shipping small tools that solve real problems.";
 
-export const AVAILABILITY = "Seeking an internship for the second semester of 2027";
+export const AVAILABILITY = "Seeking an internship starting January 2027";
 
 export const ABOUT = [
   "I started with simple scripts in my first year and moved on to full-stack web applications by my third. My coursework has covered data structures, web development and databases. I spend my free time turning coursework ideas into small, shipped tools.",
   "I’m from San Agustin, Talibon, Bohol and currently boarding in Day-as, Cebu City while studying at Cebu Technological University Main Campus.",
-  "Currently seeking an internship for the second semester of 2027.",
+  "Currently seeking an internship starting January 2027.",
 ];
 
 export type SkillGroup = { group: string; items: string[] };

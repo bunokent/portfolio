@@ -567,9 +567,9 @@ export default function Home() {
               Hiring an intern?
             </h2>
             <p className="close__lead">
-              I&rsquo;m looking for an internship on a web or product team for the
-              second semester of 2027. Email me if you&rsquo;re hiring, or if you
-              just want to talk about a project.
+              I&rsquo;m looking for an internship on a web or product team starting
+              January 2027. Email me if you&rsquo;re hiring, or if you just want
+              to talk about a project.
             </p>
             <a className="close__addr" href={`mailto:${EMAIL}`}>
               {EMAIL}

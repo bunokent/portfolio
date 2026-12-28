@@ -14,7 +14,7 @@
 
 ## About
 
-I’m a fourth-year Bachelor of Science in Information Technology student at Cebu Technological University’s Main Campus in Cebu City. I build responsive web and mobile applications through academic, collaborative, and personal projects, combining frontend interfaces with APIs and relational data. I’m currently seeking an internship for the second semester of 2027.
+I’m a fourth-year Bachelor of Science in Information Technology student at Cebu Technological University’s Main Campus in Cebu City. I build responsive web and mobile applications through academic, collaborative, and personal projects, combining frontend interfaces with APIs and relational data. I’m currently seeking an internship starting January 2027.
 
 ## Selected work
 
