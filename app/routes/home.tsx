@@ -33,15 +33,50 @@ import {
   UNIVERSITY,
 } from "~/lib/content";
 
+export const SITE_URL = "https://bunokent.site";
+export const SITE_TITLE = `${NAME} | ${ROLE}`;
+export const SITE_DESCRIPTION = `${HERO_BIO} Based in ${LOCATION}.`;
+
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: `${NAME} | ${ROLE}` },
-    {
-      name: "description",
-      content: `${HERO_BIO} Based in ${LOCATION}.`,
-    },
+    { title: SITE_TITLE },
+    { name: "description", content: SITE_DESCRIPTION },
+    // Open Graph (link previews, search engines)
+    { property: "og:type", content: "website" },
+    { property: "og:site_name", content: `${NAME} · Portfolio` },
+    { property: "og:url", content: `${SITE_URL}/` },
+    { property: "og:title", content: SITE_TITLE },
+    { property: "og:description", content: SITE_DESCRIPTION },
+    { property: "og:image", content: `${SITE_URL}/og-image.png` },
+    { property: "og:image:width", content: "1200" },
+    { property: "og:image:height", content: "630" },
+    { property: "og:image:alt", content: `Pixel “K” monogram — ${NAME}, ${ROLE}` },
+    { property: "og:locale", content: "en_US" },
+    // X / Twitter card
+    { name: "twitter:card", content: "summary_large_image" },
+    { name: "twitter:title", content: SITE_TITLE },
+    { name: "twitter:description", content: SITE_DESCRIPTION },
+    { name: "twitter:image", content: `${SITE_URL}/og-image.png` },
   ];
 }
+
+export const links: Route.LinksFunction = () => [
+  { rel: "canonical", href: `${SITE_URL}/` },
+];
+
+// Structured data so search engines show this as a person/portfolio, not a
+// generic page. Rendered server-side as JSON-LD in the Home component.
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: NAME,
+  url: `${SITE_URL}/`,
+  email: `mailto:${EMAIL}`,
+  jobTitle: ROLE,
+  homeLocation: { "@type": "Place", name: LOCATION },
+  alumniOf: { "@type": "CollegeOrUniversity", name: UNIVERSITY },
+  sameAs: [GITHUB_URL, LINKEDIN_URL],
+};
 
 type Theme = "light" | "dark";
 
@@ -212,6 +247,10 @@ export default function Home() {
 
   return (
     <div ref={rootRef} id="top">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+      />
       <div className="intro-screen" aria-hidden="true">
         <div className="intro-screen__content">
           <PixelMark size={56} className="intro-screen__logo" />
